@@ -1,0 +1,496 @@
+/* ============================================
+   Coooook — CSS Global
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap');
+
+/* --- Variables --- */
+:root {
+    --color-bg: #FAF7F2;
+    --color-bg-card: #FFFFFF;
+    --color-accent: #D94F30;
+    --color-accent-hover: #C04428;
+    --color-gold: #E8A838;
+    --color-text: #2C2C2C;
+    --color-text-light: #6B6B6B;
+    --color-border: #E8E2D9;
+    --font-heading: 'DM Serif Display', Georgia, serif;
+    --font-body: 'DM Sans', -apple-system, sans-serif;
+    --max-width: 1200px;
+    --max-width-recipe: 800px;
+    --radius: 12px;
+    --shadow: 0 2px 12px rgba(0,0,0,0.08);
+    --shadow-hover: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+/* --- Reset & Base --- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* --- Header / Navigation --- */
+.site-header {
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    padding: 1.5rem 2rem;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+    background: rgba(250, 247, 242, 0.92);
+}
+
+.site-header__title {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    color: var(--color-accent);
+    letter-spacing: 0.02em;
+}
+
+.site-header__title a:hover {
+    color: var(--color-accent-hover);
+}
+
+.site-header__subtitle {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    margin-top: 0.25rem;
+}
+
+/* --- Page d'accueil — Grille de recettes --- */
+.recipes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2.5rem 2rem;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.recipe-card {
+    background: var(--color-bg-card);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.recipe-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.recipe-card__content {
+    padding: 1.25rem 1.5rem 1.5rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.recipe-card__content h2 {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-text);
+}
+
+.recipe-card__content p {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    flex: 1;
+    margin-bottom: 0.75rem;
+}
+
+.recipe-card__meta {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.8rem;
+    color: var(--color-text-light);
+    border-top: 1px solid var(--color-border);
+    padding-top: 0.75rem;
+}
+
+.recipe-card__meta span::before {
+    margin-right: 0.3rem;
+}
+
+/* --- Page recette — Layout --- */
+.recipe-hero {
+    width: 100%;
+    max-height: 450px;
+    overflow: hidden;
+}
+
+.recipe-hero img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.recipe-content {
+    max-width: var(--max-width-recipe);
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+}
+
+.recipe-content > h1 {
+    font-family: var(--font-heading);
+    font-size: 2.4rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-text);
+}
+
+.recipe-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+}
+
+.recipe-meta span {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.recipe-description {
+    font-size: 1.05rem;
+    color: var(--color-text-light);
+    margin-bottom: 2rem;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+/* --- Lien vidéo --- */
+.recipe-video {
+    margin-bottom: 1.5rem;
+}
+
+.video-link {
+    display: inline-block;
+    background: var(--color-accent);
+    color: white;
+    padding: 0.6rem 1.25rem;
+    border-radius: 2rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.video-link:hover {
+    background: var(--color-accent-hover);
+}
+
+/* --- Sélecteur de portions --- */
+.portions-selector {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1rem 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.portions-selector__label {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.portions-selector__controls {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.portions-selector__btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid var(--color-accent);
+    background: transparent;
+    color: var(--color-accent);
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, color 0.2s;
+    line-height: 1;
+}
+
+.portions-selector__btn:hover {
+    background: var(--color-accent);
+    color: white;
+}
+
+.portions-selector__count {
+    font-size: 1.3rem;
+    font-weight: 700;
+    min-width: 2.5rem;
+    text-align: center;
+    color: var(--color-accent);
+}
+
+/* --- Ingrédients --- */
+.ingredients-section {
+    margin-bottom: 2.5rem;
+}
+
+.ingredients-section h2,
+.steps-section h2,
+.notes-section h2 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--color-text);
+}
+
+.ingredients-group h3 {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    color: var(--color-accent);
+    margin-bottom: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+.ingredients-group h3:first-child {
+    margin-top: 0;
+}
+
+.ingredients-list {
+    list-style: none;
+    padding: 0;
+}
+
+.ingredients-list .ingredient {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 1rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.3rem;
+}
+
+.ingredients-list .ingredient:last-child {
+    border-bottom: none;
+}
+
+.ingredient__quantity {
+    font-weight: 700;
+    color: var(--color-accent);
+    min-width: 3rem;
+}
+
+.ingredient__unit {
+    color: var(--color-text-light);
+    margin-right: 0.25rem;
+}
+
+/* --- Étapes --- */
+.steps-section {
+    margin-bottom: 2.5rem;
+}
+
+.steps-list {
+    list-style: none;
+    padding: 0;
+    counter-reset: step-counter;
+}
+
+.steps-list .step {
+    counter-increment: step-counter;
+    padding: 1.25rem 0 1.25rem 4rem;
+    border-bottom: 1px solid var(--color-border);
+    position: relative;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.steps-list .step:last-child {
+    border-bottom: none;
+}
+
+.steps-list .step::before {
+    content: counter(step-counter);
+    position: absolute;
+    left: 0;
+    top: 1.1rem;
+    width: 2.8rem;
+    height: 2.8rem;
+    border-radius: 50%;
+    background: var(--color-accent);
+    color: white;
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.step__title {
+    font-weight: 700;
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+/* --- Notes --- */
+.notes-section {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+.notes-section ul {
+    padding-left: 1.25rem;
+}
+
+.notes-section li {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    color: var(--color-text-light);
+    line-height: 1.6;
+}
+
+/* --- Accessoires --- */
+.accessories-section {
+    margin-bottom: 2rem;
+}
+
+.accessories-section h2 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.accessories-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.accessories-list li {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 2rem;
+    padding: 0.4rem 1rem;
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+}
+
+/* --- Footer --- */
+.site-footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid var(--color-border);
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .site-header {
+        padding: 1rem 1.25rem;
+    }
+
+    .site-header__title {
+        font-size: 1.6rem;
+    }
+
+    .recipes-grid {
+        grid-template-columns: 1fr;
+        padding: 1.5rem 1rem;
+        gap: 1.5rem;
+    }
+
+    .recipe-hero img {
+        height: 280px;
+    }
+
+    .recipe-content {
+        padding: 1.5rem 1rem 3rem;
+    }
+
+    .recipe-content > h1 {
+        font-size: 1.8rem;
+    }
+
+    .recipe-meta {
+        gap: 1rem;
+    }
+
+    .portions-selector {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        padding: 0.75rem 1rem;
+    }
+
+    .steps-list .step {
+        padding-left: 3.5rem;
+    }
+
+    .steps-list .step::before {
+        width: 2.4rem;
+        height: 2.4rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .recipes-grid {
+        padding: 1rem 0.75rem;
+    }
+
+    .recipe-card img {
+        height: 180px;
+    }
+
+    .recipe-content > h1 {
+        font-size: 1.5rem;
+    }
+}

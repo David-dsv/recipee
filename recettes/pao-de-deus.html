@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pão de Deus — Coooook</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1 class="site-header__title"><a href="../index.html">Coooook</a></h1>
+    </header>
+
+    <div class="recipe-hero">
+        <img src="../paodedeus.jpg" alt="Pão de Deus — petits pains portugais dorés avec garniture coco et sucre glace">
+    </div>
+
+    <main class="recipe-content">
+        <h1>Pão de Deus</h1>
+
+        <div class="recipe-meta">
+            <span>8 unités</span>
+            <span>Manipulation : 30 min</span>
+            <span>Temps total : 3 à 4 heures</span>
+        </div>
+
+        <p class="recipe-description">
+            Pain portugais sucré d'une douceur divine, coiffé d'une garniture croustillante à la noix de coco.
+            Son nom signifie littéralement « Pain de Dieu » — et une bouchée suffit à comprendre pourquoi.
+        </p>
+
+        <div class="recipe-video">
+            <a href="https://www.youtube.com/watch?v=_-nW8FKblgc" target="_blank" rel="noopener" class="video-link">Voir la vidéo recette (YouTube)</a>
+        </div>
+
+        <!-- Sélecteur de portions -->
+        <div class="portions-selector" data-default-portions="8">
+            <span class="portions-selector__label">Portions :</span>
+            <div class="portions-selector__controls">
+                <button class="portions-selector__btn portions-selector__btn--minus" aria-label="Moins de portions">−</button>
+                <span class="portions-selector__count">8</span>
+                <button class="portions-selector__btn portions-selector__btn--plus" aria-label="Plus de portions">+</button>
+            </div>
+        </div>
+
+        <!-- Ingrédients -->
+        <section class="ingredients-section">
+            <h2>Ingrédients</h2>
+
+            <div class="ingredients-group">
+                <h3>Pâte</h3>
+                <ul class="ingredients-list">
+                    <li class="ingredient" data-base-quantity="250" data-unit="g">
+                        <span class="ingredient__quantity">250</span> <span class="ingredient__unit">g</span> de farine de blé (T55/T65)
+                    </li>
+                    <li class="ingredient" data-base-quantity="2" data-unit="g">
+                        <span class="ingredient__quantity">2</span> <span class="ingredient__unit">g</span> de levure boulangère sèche instantanée
+                    </li>
+                    <li class="ingredient" data-base-quantity="50" data-unit="g">
+                        <span class="ingredient__quantity">50</span> <span class="ingredient__unit">g</span> de sucre
+                    </li>
+                    <li class="ingredient" data-base-quantity="0.25" data-unit="unité">
+                        Zestes de <span class="ingredient__quantity">¼</span> <span class="ingredient__unit"></span> d'orange
+                    </li>
+                    <li class="ingredient" data-base-quantity="30" data-unit="g">
+                        <span class="ingredient__quantity">30</span> <span class="ingredient__unit">g</span> d'œuf (½ œuf)
+                    </li>
+                    <li class="ingredient" data-base-quantity="125" data-unit="ml">
+                        <span class="ingredient__quantity">125</span> <span class="ingredient__unit">ml</span> de lait entier (110–140 ml selon la farine)
+                    </li>
+                    <li class="ingredient" data-base-quantity="5" data-unit="g">
+                        <span class="ingredient__quantity">5</span> <span class="ingredient__unit">g</span> de sel
+                    </li>
+                    <li class="ingredient" data-base-quantity="25" data-unit="g">
+                        <span class="ingredient__quantity">25</span> <span class="ingredient__unit">g</span> de beurre doux (ramolli en pommade)
+                    </li>
+                </ul>
+            </div>
+
+            <div class="ingredients-group">
+                <h3>Garniture coco</h3>
+                <ul class="ingredients-list">
+                    <li class="ingredient" data-base-quantity="50" data-unit="g">
+                        <span class="ingredient__quantity">50</span> <span class="ingredient__unit">g</span> de noix de coco râpée déshydratée
+                    </li>
+                    <li class="ingredient" data-base-quantity="50" data-unit="g">
+                        <span class="ingredient__quantity">50</span> <span class="ingredient__unit">g</span> de sucre
+                    </li>
+                    <li class="ingredient" data-base-quantity="50" data-unit="g">
+                        <span class="ingredient__quantity">50</span> <span class="ingredient__unit">g</span> d'œuf (1 œuf)
+                    </li>
+                    <li class="ingredient" data-base-quantity="20" data-unit="g">
+                        <span class="ingredient__quantity">20</span> <span class="ingredient__unit">g</span> de beurre doux fondu
+                    </li>
+                    <li class="ingredient" data-base-quantity="30" data-unit="ml">
+                        <span class="ingredient__quantity">30</span> <span class="ingredient__unit">ml</span> d'eau tiède
+                    </li>
+                    <li class="ingredient">
+                        Sucre glace (finition)
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Accessoires -->
+        <section class="accessories-section">
+            <h2>Accessoires</h2>
+            <ul class="accessories-list">
+                <li>Balance de précision</li>
+                <li>Robot pâtissier (crochet)</li>
+                <li>Film alimentaire</li>
+                <li>Papier sulfurisé</li>
+                <li>Grille de refroidissement</li>
+            </ul>
+        </section>
+
+        <!-- Étapes -->
+        <section class="steps-section">
+            <h2>Instructions</h2>
+            <ol class="steps-list">
+                <li class="step">
+                    <span class="step__title">Mélanger les ingrédients secs</span>
+                    Dans le bol d'un robot pâtissier équipé du crochet, mélanger la farine, la levure sèche instantanée, le sucre et les zestes d'orange. Ajouter l'œuf battu et le lait entier tiédi à environ 30 °C. Pétrir en vitesse lente pendant 5 minutes jusqu'à obtenir une pâte homogène.
+                </li>
+                <li class="step">
+                    <span class="step__title">Ajouter le sel et le beurre</span>
+                    Ajouter le sel et le beurre doux ramolli (en pommade). Continuer à pétrir en vitesse moyenne pendant 8 à 10 minutes. La pâte doit être lisse, élastique, brillante et se décoller des parois du bol. Elle ne doit pas se déchirer quand on l'étire (test du voile).
+                </li>
+                <li class="step">
+                    <span class="step__title">Première fermentation (pointage)</span>
+                    Former une boule, la placer dans un récipient légèrement huilé. Couvrir de film alimentaire et laisser lever à température ambiante (environ 25 °C) jusqu'à ce que la pâte double de volume. Cela prend entre 1 h 30 et 2 h selon la température.
+                </li>
+                <li class="step">
+                    <span class="step__title">Division et façonnage</span>
+                    Dégazer délicatement la pâte sur un plan de travail légèrement fariné. La diviser en 8 portions égales (environ 60 g chacune). Façonner chaque portion en une boule bien ronde et lisse, en repliant les bords vers le dessous et en roulant sous la paume de la main.
+                </li>
+                <li class="step">
+                    <span class="step__title">Deuxième fermentation (apprêt)</span>
+                    Disposer les boules sur une plaque recouverte de papier sulfurisé, en laissant de l'espace entre chacune. Couvrir d'un linge propre et laisser lever encore 45 à 50 minutes, jusqu'à ce qu'elles doublent de volume. Elles doivent être gonflées et rebondir lentement quand on les presse du doigt.
+                </li>
+                <li class="step">
+                    <span class="step__title">Préparer la garniture coco</span>
+                    Pendant l'apprêt, préparer la garniture. Dans un bol, mélanger la noix de coco râpée, le sucre, l'œuf battu, le beurre fondu et l'eau tiède. Bien mélanger jusqu'à obtenir une pâte de coco homogène et légèrement collante.
+                </li>
+                <li class="step">
+                    <span class="step__title">Préchauffer le four</span>
+                    Préchauffer le four à 180 °C (chaleur conventionnelle, résistance du bas de préférence).
+                </li>
+                <li class="step">
+                    <span class="step__title">Appliquer la garniture coco</span>
+                    Diviser la garniture en 8 portions. Avec les mains légèrement humides, aplatir chaque portion et la déposer délicatement sur le dessus de chaque boule de pâte levée, en recouvrant généreusement toute la surface supérieure. Presser très légèrement pour que la garniture adhère.
+                </li>
+                <li class="step">
+                    <span class="step__title">Cuisson</span>
+                    Enfourner les pães de Deus et cuire environ 15 à 16 minutes, jusqu'à ce que la garniture coco soit dorée et les pains bien cuits. Surveiller à partir de 15 minutes car la noix de coco peut brunir rapidement.
+                </li>
+                <li class="step">
+                    <span class="step__title">Finition</span>
+                    Sortir du four et laisser tiédir sur une grille. Saupoudrer généreusement de sucre glace avant de servir.
+                </li>
+            </ol>
+        </section>
+
+        <!-- Notes -->
+        <section class="notes-section">
+            <h2>Notes</h2>
+            <ul>
+                <li>Le lait peut varier entre 110 et 140 ml selon l'absorption de votre farine. Commencez par 110 ml et ajoutez progressivement si la pâte est trop sèche.</li>
+                <li>Les zestes d'orange sont essentiels : ils donnent le parfum caractéristique du Pão de Deus portugais. Utilisez ¼ d'orange (uniquement la partie colorée, sans le blanc amer).</li>
+                <li>Le temps de manipulation est d'environ 30 minutes, le temps total de préparation (avec les fermentations) est de 3 à 4 heures.</li>
+                <li>Si vous n'avez pas de robot, pétrissez à la main pendant environ 15 à 20 minutes au total.</li>
+                <li>Conservation : se déguste idéalement le jour même, tiède. Peut se congeler une fois cuit.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Coooook — Mes recettes maison</p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

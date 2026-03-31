@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le véritable Tiramisu — Coooook</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1 class="site-header__title"><a href="../index.html">Coooook</a></h1>
+    </header>
+
+    <div class="recipe-hero">
+        <img src="../tiramisu.jpg" alt="Tiramisu classique au mascarpone, cacao et biscuits boudoirs">
+    </div>
+
+    <main class="recipe-content">
+        <h1>Le véritable Tiramisu</h1>
+
+        <div class="recipe-meta">
+            <span>4 personnes</span>
+            <span>Préparation : 15 min</span>
+            <span>Repos : 4 h minimum (idéalement 24 h)</span>
+        </div>
+
+        <p class="recipe-description">
+            Le grand classique italien dans sa version authentique : mascarpone Galbani, œufs, café corsé
+            et une touche d'amaretto. Simple, élégant, irrésistible.
+        </p>
+
+        <!-- Sélecteur de portions -->
+        <div class="portions-selector" data-default-portions="4">
+            <span class="portions-selector__label">Portions :</span>
+            <div class="portions-selector__controls">
+                <button class="portions-selector__btn portions-selector__btn--minus" aria-label="Moins de portions">−</button>
+                <span class="portions-selector__count">4</span>
+                <button class="portions-selector__btn portions-selector__btn--plus" aria-label="Plus de portions">+</button>
+            </div>
+        </div>
+
+        <!-- Ingrédients -->
+        <section class="ingredients-section">
+            <h2>Ingrédients</h2>
+
+            <div class="ingredients-group">
+                <ul class="ingredients-list">
+                    <li class="ingredient" data-base-quantity="250" data-unit="g">
+                        <span class="ingredient__quantity">250</span> <span class="ingredient__unit">g</span> de Mascarpone Galbani
+                    </li>
+                    <li class="ingredient" data-base-quantity="3" data-unit="unité">
+                        <span class="ingredient__quantity">3</span> <span class="ingredient__unit"></span> œufs
+                    </li>
+                    <li class="ingredient" data-base-quantity="50" data-unit="g">
+                        <span class="ingredient__quantity">50</span> <span class="ingredient__unit">g</span> de sucre
+                    </li>
+                    <li class="ingredient" data-base-quantity="1" data-unit="verre">
+                        <span class="ingredient__quantity">1</span> <span class="ingredient__unit">verre</span> de café fort
+                    </li>
+                    <li class="ingredient">
+                        Amaretto ou Rhum (à votre goût)
+                    </li>
+                    <li class="ingredient" data-base-quantity="1" data-unit="paquet">
+                        <span class="ingredient__quantity">1</span> <span class="ingredient__unit">paquet</span> de biscuits boudoirs
+                    </li>
+                    <li class="ingredient">
+                        Cacao en poudre (non sucré, pour la finition)
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Accessoires -->
+        <section class="accessories-section">
+            <h2>Accessoires</h2>
+            <ul class="accessories-list">
+                <li>Plat rectangulaire</li>
+                <li>Fouet ou batteur électrique</li>
+                <li>Spatule</li>
+                <li>Tamis (pour le cacao)</li>
+            </ul>
+        </section>
+
+        <!-- Étapes -->
+        <section class="steps-section">
+            <h2>Instructions</h2>
+            <ol class="steps-list">
+                <li class="step">
+                    <span class="step__title">Séparer les œufs</span>
+                    Commencez par séparer les blancs des jaunes d'œufs.
+                </li>
+                <li class="step">
+                    <span class="step__title">Blanchir les jaunes</span>
+                    Battez vigoureusement le sucre en poudre avec les jaunes jusqu'au blanchissement du mélange. Le mélange doit devenir mousseux et pâle.
+                </li>
+                <li class="step">
+                    <span class="step__title">Incorporer le mascarpone</span>
+                    Ajoutez le Mascarpone Galbani. Mélangez bien jusqu'à obtenir une surface lisse et homogène. Sortez le mascarpone 15 minutes avant pour qu'il soit bien crémeux.
+                </li>
+                <li class="step">
+                    <span class="step__title">Aromatiser</span>
+                    Ajoutez un trait de rhum, de marsala ou d'amaretto, avec modération, pour apporter de la légèreté.
+                </li>
+                <li class="step">
+                    <span class="step__title">Monter les blancs en neige</span>
+                    Montez les blancs en neige bien fermes en les battant vivement. Ajoutez une pincée de sel pour plus de fermeté. Incorporez-les délicatement à la préparation au mascarpone à l'aide d'une spatule, en soulevant la masse de bas en haut pour ne pas casser les blancs.
+                </li>
+                <li class="step">
+                    <span class="step__title">Première couche de biscuits</span>
+                    Préparez un café fort et laissez-le tiédir. Trempez rapidement les biscuits boudoirs dans le café (ne pas les laisser trop longtemps, ils doivent rester légèrement fermes) et disposez-les sur le fond du plat.
+                </li>
+                <li class="step">
+                    <span class="step__title">Première couche de crème</span>
+                    Recouvrez les biscuits avec la moitié de la préparation au mascarpone. Étalez uniformément.
+                </li>
+                <li class="step">
+                    <span class="step__title">Deuxième couche de biscuits</span>
+                    Disposez une deuxième couche de biscuits boudoirs imbibés de café.
+                </li>
+                <li class="step">
+                    <span class="step__title">Couche de crème finale</span>
+                    Recouvrez avec la seconde moitié de la crème mascarpone. Lissez bien la surface.
+                </li>
+                <li class="step">
+                    <span class="step__title">Repos au réfrigérateur</span>
+                    Placez au réfrigérateur pendant 4 heures minimum. Idéalement, laissez reposer 24 heures pour que les saveurs se développent pleinement.
+                </li>
+                <li class="step">
+                    <span class="step__title">Finition et service</span>
+                    Au moment de servir, saupoudrez généreusement de cacao amer non sucré à travers un tamis. Vous pouvez aussi ajouter des copeaux de chocolat.
+                </li>
+            </ol>
+        </section>
+
+        <!-- Notes -->
+        <section class="notes-section">
+            <h2>Notes</h2>
+            <ul>
+                <li>Le mascarpone doit être sorti du réfrigérateur 15 minutes avant pour être bien crémeux et facile à travailler.</li>
+                <li>Le café doit être fort et tiède — pas brûlant, sinon les biscuits se désintègrent.</li>
+                <li>Trempez les boudoirs rapidement : 1 à 2 secondes de chaque côté suffisent.</li>
+                <li>Le tiramisu est meilleur après 24 h au frigo — la patience est récompensée !</li>
+                <li>Le sucre roux peut remplacer le sucre blanc pour rehausser la saveur.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Coooook — Mes recettes maison</p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

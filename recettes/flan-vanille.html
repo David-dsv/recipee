@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flan Vanille du Chef — Coooook</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1 class="site-header__title"><a href="../index.html">Coooook</a></h1>
+    </header>
+
+    <div class="recipe-hero">
+        <img src="../flan.webp" alt="Flan vanille du chef avec pâte sucrée, caramélisé sur le dessus">
+    </div>
+
+    <main class="recipe-content">
+        <h1>Flan Vanille du Chef</h1>
+
+        <div class="recipe-meta">
+            <span>8 parts</span>
+            <span>Préparation : 45 min</span>
+            <span>Cuisson : ~50 min</span>
+            <span>Repos : 1 nuit au frais</span>
+        </div>
+
+        <p class="recipe-description">
+            Flan vanille de chef pâtissier avec pâte sucrée maison et glaçage vanille.
+            Pour un cercle de 18 cm × 6 cm de haut.
+            Le flan parfait pour impressionner même votre coach sportif.
+        </p>
+
+        <div class="recipe-video">
+            <a href="https://www.tiktok.com/@nicook_off/video/7531423944088227094" target="_blank" rel="noopener" class="video-link">Voir la vidéo recette (TikTok)</a>
+        </div>
+
+        <!-- Sélecteur de portions -->
+        <div class="portions-selector" data-default-portions="8">
+            <span class="portions-selector__label">Parts :</span>
+            <div class="portions-selector__controls">
+                <button class="portions-selector__btn portions-selector__btn--minus" aria-label="Moins de portions">−</button>
+                <span class="portions-selector__count">8</span>
+                <button class="portions-selector__btn portions-selector__btn--plus" aria-label="Plus de portions">+</button>
+            </div>
+        </div>
+
+        <!-- Ingrédients -->
+        <section class="ingredients-section">
+            <h2>Ingrédients</h2>
+
+            <div class="ingredients-group">
+                <h3>Appareil à flan</h3>
+                <ul class="ingredients-list">
+                    <li class="ingredient" data-base-quantity="700" data-unit="g">
+                        <span class="ingredient__quantity">700</span> <span class="ingredient__unit">g</span> de lait entier
+                    </li>
+                    <li class="ingredient" data-base-quantity="140" data-unit="g">
+                        <span class="ingredient__quantity">140</span> <span class="ingredient__unit">g</span> de jaunes d'œufs
+                    </li>
+                    <li class="ingredient" data-base-quantity="140" data-unit="g">
+                        <span class="ingredient__quantity">140</span> <span class="ingredient__unit">g</span> de sucre
+                    </li>
+                    <li class="ingredient" data-base-quantity="60" data-unit="g">
+                        <span class="ingredient__quantity">60</span> <span class="ingredient__unit">g</span> de Maïzena
+                    </li>
+                    <li class="ingredient" data-base-quantity="100" data-unit="g">
+                        <span class="ingredient__quantity">100</span> <span class="ingredient__unit">g</span> de beurre
+                    </li>
+                    <li class="ingredient" data-base-quantity="200" data-unit="g">
+                        <span class="ingredient__quantity">200</span> <span class="ingredient__unit">g</span> de crème liquide entière
+                    </li>
+                    <li class="ingredient" data-base-quantity="2" data-unit="unité">
+                        <span class="ingredient__quantity">2</span> <span class="ingredient__unit"></span> gousses de vanille
+                    </li>
+                </ul>
+            </div>
+
+            <div class="ingredients-group">
+                <h3>Pâte sucrée</h3>
+                <ul class="ingredients-list">
+                    <li class="ingredient" data-base-quantity="250" data-unit="g">
+                        <span class="ingredient__quantity">250</span> <span class="ingredient__unit">g</span> de farine
+                    </li>
+                    <li class="ingredient" data-base-quantity="150" data-unit="g">
+                        <span class="ingredient__quantity">150</span> <span class="ingredient__unit">g</span> de beurre (pommade)
+                    </li>
+                    <li class="ingredient" data-base-quantity="85" data-unit="g">
+                        <span class="ingredient__quantity">85</span> <span class="ingredient__unit">g</span> de sucre glace
+                    </li>
+                    <li class="ingredient" data-base-quantity="40" data-unit="g">
+                        <span class="ingredient__quantity">40</span> <span class="ingredient__unit">g</span> de poudre d'amandes
+                    </li>
+                    <li class="ingredient" data-base-quantity="1" data-unit="unité">
+                        <span class="ingredient__quantity">1</span> <span class="ingredient__unit"></span> gousse de vanille
+                    </li>
+                    <li class="ingredient" data-base-quantity="1" data-unit="unité">
+                        <span class="ingredient__quantity">1</span> <span class="ingredient__unit"></span> œuf entier
+                    </li>
+                    <li class="ingredient">
+                        1 pincée de fleur de sel
+                    </li>
+                </ul>
+            </div>
+
+            <div class="ingredients-group">
+                <h3>Glaçage vanille</h3>
+                <ul class="ingredients-list">
+                    <li class="ingredient" data-base-quantity="100" data-unit="g">
+                        <span class="ingredient__quantity">100</span> <span class="ingredient__unit">g</span> d'eau
+                    </li>
+                    <li class="ingredient" data-base-quantity="50" data-unit="g">
+                        <span class="ingredient__quantity">50</span> <span class="ingredient__unit">g</span> de sucre
+                    </li>
+                    <li class="ingredient" data-base-quantity="2" data-unit="g">
+                        <span class="ingredient__quantity">2</span> <span class="ingredient__unit">g</span> de pectine
+                    </li>
+                    <li class="ingredient" data-base-quantity="1" data-unit="c. à café">
+                        <span class="ingredient__quantity">1</span> <span class="ingredient__unit">c. à café</span> de jus de citron
+                    </li>
+                    <li class="ingredient" data-base-quantity="2" data-unit="unité">
+                        <span class="ingredient__quantity">2</span> <span class="ingredient__unit"></span> gousses de vanille usagées
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Accessoires -->
+        <section class="accessories-section">
+            <h2>Accessoires</h2>
+            <ul class="accessories-list">
+                <li>Cercle à pâtisserie 18 cm × 6 cm</li>
+                <li>Robot pâtissier (feuille)</li>
+                <li>Casserole</li>
+                <li>Fouet</li>
+                <li>Maryse</li>
+                <li>Rouleau à pâtisserie</li>
+                <li>Film alimentaire</li>
+                <li>Papier sulfurisé</li>
+            </ul>
+        </section>
+
+        <!-- Étapes -->
+        <section class="steps-section">
+            <h2>Instructions</h2>
+            <ol class="steps-list">
+                <li class="step">
+                    <span class="step__title">Préparer la pâte sucrée</span>
+                    Dans le robot muni de la feuille, crémer le beurre pommade avec le sucre glace. Ajouter la poudre d'amandes, la fleur de sel et les grains de la gousse de vanille. Incorporer l'œuf, puis la farine d'un coup (mélanger 20 secondes max). Fraiser sur le plan de travail, former un disque, filmer au contact. Réfrigérer au moins 1 heure.
+                </li>
+                <li class="step">
+                    <span class="step__title">Foncer le cercle</span>
+                    Abaisser la pâte à 3-4 mm d'épaisseur. Foncer le cercle de 18 cm × 6 cm posé sur une plaque avec papier sulfurisé. Bien faire adhérer la pâte dans les angles, laisser dépasser légèrement sur le bord. Piquer le fond à la fourchette. Remettre au frais 20 minutes.
+                </li>
+                <li class="step">
+                    <span class="step__title">Cuire la pâte à blanc</span>
+                    Préchauffer le four à 170 °C. Garnir le fond de papier sulfurisé et de billes de cuisson (ou légumes secs). Enfourner 15 minutes, retirer les billes, puis poursuivre 5 à 8 minutes jusqu'à coloration dorée. Réserver.
+                </li>
+                <li class="step">
+                    <span class="step__title">Infuser le lait à la vanille</span>
+                    Fendre les 2 gousses de vanille en deux, gratter les grains. Dans une casserole, porter le lait et la crème à frémissement avec les gousses et les grains de vanille. Couper le feu et laisser infuser 10 minutes. Retirer les gousses (les réserver pour le glaçage).
+                </li>
+                <li class="step">
+                    <span class="step__title">Préparer l'appareil à flan</span>
+                    Dans un bol, fouetter les jaunes d'œufs avec le sucre jusqu'à blanchiment. Ajouter la Maïzena et bien mélanger. Verser progressivement le lait vanillé chaud en filet tout en fouettant. Reverser le tout dans la casserole.
+                </li>
+                <li class="step">
+                    <span class="step__title">Cuire la crème pâtissière</span>
+                    Cuire à feu moyen en remuant constamment au fouet. La crème va épaissir d'un coup — continuer à fouetter vigoureusement 1 à 2 minutes après ébullition pour bien cuire la Maïzena. Hors du feu, ajouter le beurre coupé en morceaux et mélanger jusqu'à ce qu'il soit fondu et incorporé.
+                </li>
+                <li class="step">
+                    <span class="step__title">Couler et cuire le flan</span>
+                    Préchauffer le four à 200 °C. Verser l'appareil à flan directement dans le fond de tarte précuit. Enfourner 30 à 40 minutes : le flan doit être bien doré sur le dessus, voire légèrement brûlé par endroits (c'est normal et souhaitable). Il tremble encore au centre à la sortie du four.
+                </li>
+                <li class="step">
+                    <span class="step__title">Repos</span>
+                    Laisser refroidir complètement à température ambiante, puis placer au réfrigérateur toute une nuit. Le flan prend sa texture ferme et crémeuse en refroidissant.
+                </li>
+                <li class="step">
+                    <span class="step__title">Préparer le glaçage vanille</span>
+                    Mélanger le sucre et la pectine à sec. Dans une casserole, porter l'eau à ébullition avec les gousses de vanille usagées. Ajouter le mélange sucre-pectine en pluie en fouettant. Laisser bouillir 1 minute. Ajouter le filet de jus de citron. Filtrer et laisser tiédir.
+                </li>
+                <li class="step">
+                    <span class="step__title">Glacer et servir</span>
+                    Démouler le flan. Napper le dessus avec le glaçage vanille tiède à l'aide d'un pinceau ou en le versant doucement. Laisser figer quelques minutes au frais. Servir bien frais.
+                </li>
+            </ol>
+        </section>
+
+        <!-- Notes -->
+        <section class="notes-section">
+            <h2>Notes</h2>
+            <ul>
+                <li>Le cercle de 18 cm × 6 cm de haut est important : il donne un flan épais et généreux comme en pâtisserie.</li>
+                <li>Ne pas hésiter à laisser le dessus bien colorer voire légèrement brûler — c'est la signature d'un flan de chef.</li>
+                <li>Le repos d'une nuit au frigo est indispensable pour que le flan prenne sa texture parfaite.</li>
+                <li>Les gousses de vanille usagées de l'appareil sont recyclées dans le glaçage — zéro gâchis.</li>
+                <li>Se conserve 3 jours au réfrigérateur.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Coooook — Mes recettes maison</p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
